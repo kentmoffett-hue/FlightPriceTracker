@@ -1,66 +1,39 @@
 [
   {
-    "city": "Samana",
-    "country": "Dominican Republic",
-    "code": "AZS",
-    "price": 986.0,
-    "outbound": "2027-07-11",
-    "return": "2027-07-18",
-    "date": "2026-11-29"
-  },
-  {
-    "city": "Denpasar",
-    "country": "Indonesia",
-    "code": "DPS",
-    "price": 1294.0,
-    "outbound": "2027-07-11",
-    "return": "2027-07-19",
-    "date": "2026-11-29"
-  },
-  {
     "city": "Tokyo",
     "country": "Japan",
     "code": "NRT",
-    "price": 1110.0,
-    "outbound": "2027-07-24",
-    "return": "2027-08-02",
-    "date": "2026-11-29"
-  },
-  {
-    "city": "Saint Vincent",
-    "country": "St. Vincent & Grenadines",
-    "code": "SVD",
-    "price": 718.0,
-    "outbound": "2027-07-15",
-    "return": "2027-07-22",
-    "date": "2026-11-29"
-  },
-  {
-    "city": "Brisbane",
-    "country": "Australia",
-    "code": "BNE",
-    "price": 1686.0,
-    "outbound": "2027-07-25",
-    "return": "2027-08-01",
-    "date": "2026-11-29"
-  },
-  {
-    "city": "San Juan",
-    "country": "Puerto Rico",
-    "code": "SJU",
-    "price": 484.0,
-    "outbound": "2027-07-02",
-    "return": "2027-07-08",
-    "date": "2026-11-29"
+    "price": 1105.0,
+    "outbound": "2027-07-26",
+    "return": "2027-08-03",
+    "date": "2026-12-02"
   },
   {
     "city": "Montego Bay",
     "country": "Jamaica",
     "code": "MBJ",
-    "price": 465.0,
-    "outbound": "2027-07-17",
-    "return": "2027-07-24",
-    "date": "2026-11-29"
+    "price": 451.0,
+    "outbound": "2027-07-10",
+    "return": "2027-07-17",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "San Juan",
+    "country": "Puerto Rico",
+    "code": "SJU",
+    "price": 483.0,
+    "outbound": "2027-07-19",
+    "return": "2027-07-25",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "Saint Vincent",
+    "country": "St. Vincent & Grenadines",
+    "code": "SVD",
+    "price": 742.0,
+    "outbound": "2027-07-15",
+    "return": "2027-07-22",
+    "date": "2026-12-02"
   },
   {
     "city": "Faro",
@@ -69,34 +42,25 @@
     "price": 762.0,
     "outbound": "2027-07-04",
     "return": "2027-07-12",
-    "date": "2026-11-29"
+    "date": "2026-12-02"
   },
   {
-    "city": "Santa Mar\u00eda Huatulco",
+    "city": "Denpasar",
+    "country": "Indonesia",
+    "code": "DPS",
+    "price": 1474.0,
+    "outbound": "2027-07-26",
+    "return": "2027-08-04",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "Guadalajara",
     "country": "Mexico",
-    "code": "HUX",
-    "price": 921.0,
-    "outbound": "2027-07-01",
-    "return": "2027-07-07",
-    "date": "2026-11-29"
-  },
-  {
-    "city": "Kailua-Kona",
-    "country": "United States",
-    "code": "KOA",
-    "price": 804.0,
-    "outbound": "2027-07-01",
-    "return": "2027-07-07",
-    "date": "2026-11-29"
-  },
-  {
-    "city": "Melbourne",
-    "country": "Australia",
-    "code": "MEL",
-    "price": 1756.0,
-    "outbound": "2027-07-25",
-    "return": "2027-08-03",
-    "date": "2026-11-29"
+    "code": "GDL",
+    "price": 476.0,
+    "outbound": "2027-07-15",
+    "return": "2027-07-22",
+    "date": "2026-12-02"
   },
   {
     "city": "Punta Cana",
@@ -105,61 +69,88 @@
     "price": 456.0,
     "outbound": "2027-07-17",
     "return": "2027-07-24",
-    "date": "2026-11-29"
-  },
-  {
-    "city": "Guadalajara",
-    "country": "Mexico",
-    "code": "GDL",
-    "price": 489.0,
-    "outbound": "2027-07-15",
-    "return": "2027-07-22",
-    "date": "2026-11-29"
+    "date": "2026-12-02"
   },
   {
     "city": "Bogot\u00e1",
     "country": "Colombia",
     "code": "BOG",
-    "price": 602.0,
+    "price": 601.0,
     "outbound": "2027-07-05",
     "return": "2027-07-13",
-    "date": "2026-11-29"
+    "date": "2026-12-02"
   },
   {
-    "city": "Auckland",
-    "country": "New Zealand",
-    "code": "AKL",
-    "price": 1806.0,
-    "outbound": "2027-07-29",
-    "return": "2027-08-04",
-    "date": "2026-11-29"
+    "city": "Pointe-\u00e0-Pitre",
+    "country": "Guadeloupe",
+    "code": "PTP",
+    "price": 713.0,
+    "outbound": "2027-07-04",
+    "return": "2027-07-11",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "Belo Horizonte",
+    "country": "Brazil",
+    "code": "CNF",
+    "price": 1063.0,
+    "outbound": "2027-07-26",
+    "return": "2027-08-01",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "Santa Mar\u00eda Huatulco",
+    "country": "Mexico",
+    "code": "HUX",
+    "price": 996.0,
+    "outbound": "2027-07-01",
+    "return": "2027-07-07",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "Salvador",
+    "country": "Brazil",
+    "code": "SSA",
+    "price": 1083.0,
+    "outbound": "2027-07-26",
+    "return": "2027-08-01",
+    "date": "2026-12-02"
   },
   {
     "city": "Recife",
     "country": "Brazil",
     "code": "REC",
-    "price": 1193.0,
-    "outbound": "2027-07-03",
-    "return": "2027-07-09",
-    "date": "2026-11-29"
+    "price": 1237.0,
+    "outbound": "2027-07-25",
+    "return": "2027-08-03",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "Kailua-Kona",
+    "country": "United States",
+    "code": "KOA",
+    "price": 878.0,
+    "outbound": "2027-07-09",
+    "return": "2027-07-15",
+    "date": "2026-12-02"
   },
   {
     "city": "Bras\u00edlia",
     "country": "Brazil",
     "code": "BSB",
-    "price": 1039.0,
-    "outbound": "2027-07-01",
-    "return": "2027-07-08",
-    "date": "2026-11-29"
+    "price": 1045.0,
+    "outbound": "2027-07-05",
+    "return": "2027-07-14",
+    "date": "2026-12-02"
   },
   {
-    "city": "Hanoi",
-    "country": "Vietnam",
-    "code": "HAN",
-    "price": 1380.0,
-    "outbound": "2027-07-09",
-    "return": "2027-07-15",
-    "date": "2026-11-29"
+    "city": "Auckland",
+    "country": "New Zealand",
+    "code": "AKL",
+    "price": 1950.0,
+    "outbound": "2027-07-25",
+    "return": "2027-08-03",
+    "date": "2026-12-02"
   },
   {
     "city": "Minneapolis",
@@ -168,105 +159,114 @@
     "price": 517.0,
     "outbound": "2027-07-15",
     "return": "2027-07-22",
-    "date": "2026-11-29"
-  },
-  {
-    "city": "Kahului",
-    "country": "United States",
-    "code": "OGG",
-    "price": 636.0,
-    "outbound": "2027-07-01",
-    "return": "2027-07-08",
-    "date": "2026-11-29"
-  },
-  {
-    "city": "Pointe-\u00e0-Pitre",
-    "country": "Guadeloupe",
-    "code": "PTP",
-    "price": 783.0,
-    "outbound": "2027-07-02",
-    "return": "2027-07-09",
-    "date": "2026-11-29"
-  },
-  {
-    "city": "Salvador",
-    "country": "Brazil",
-    "code": "SSA",
-    "price": 1121.0,
-    "outbound": "2027-07-25",
-    "return": "2027-08-01",
-    "date": "2026-11-29"
-  },
-  {
-    "city": "Entebbe",
-    "country": "Uganda",
-    "code": "EBB",
-    "price": 1611.0,
-    "outbound": "2027-07-03",
-    "return": "2027-07-10",
-    "date": "2026-11-29"
-  },
-  {
-    "city": "Sydney",
-    "country": "Australia",
-    "code": "SYD",
-    "price": 1748.0,
-    "outbound": "2027-07-15",
-    "return": "2027-07-24",
-    "date": "2026-11-29"
+    "date": "2026-12-02"
   },
   {
     "city": "Frankfurt am Main",
     "country": "Germany",
     "code": "FRA",
-    "price": 919.0,
+    "price": 918.0,
+    "outbound": "2027-07-15",
+    "return": "2027-07-21",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "Kauai",
+    "country": "United States",
+    "code": "LIH",
+    "price": 1008.0,
     "outbound": "2027-07-12",
     "return": "2027-07-19",
-    "date": "2026-11-29"
+    "date": "2026-12-02"
   },
   {
     "city": "Antalya",
     "country": "T\u00fcrkiye",
     "code": "AYT",
-    "price": 1312.0,
+    "price": 1309.0,
     "outbound": "2027-07-03",
     "return": "2027-07-10",
-    "date": "2026-11-29"
-  },
-  {
-    "city": "Federal Territory of Kuala Lumpur",
-    "country": "Malaysia",
-    "code": "KUL",
-    "price": 1421.0,
-    "outbound": "2027-07-12",
-    "return": "2027-07-18",
-    "date": "2026-11-29"
+    "date": "2026-12-02"
   },
   {
     "city": "Dar es Salaam",
     "country": "Tanzania",
     "code": "DAR",
-    "price": 1739.0,
+    "price": 1742.0,
     "outbound": "2027-07-03",
     "return": "2027-07-12",
-    "date": "2026-11-29"
+    "date": "2026-12-02"
   },
   {
-    "city": "Guatemala City",
-    "country": "Guatemala",
-    "code": "GUA",
-    "price": 592.0,
-    "outbound": "2027-07-08",
-    "return": "2027-07-15",
-    "date": "2026-11-29"
+    "city": "Toulouse",
+    "country": "France",
+    "code": "TLS",
+    "price": 1154.0,
+    "outbound": "2027-07-05",
+    "return": "2027-07-14",
+    "date": "2026-12-02"
   },
   {
-    "city": "Fort-de-France",
-    "country": "Martinique",
-    "code": "FDF",
-    "price": 712.0,
+    "city": "Helsinki",
+    "country": "Finland",
+    "code": "HEL",
+    "price": 1092.0,
     "outbound": "2027-07-17",
-    "return": "2027-07-26",
-    "date": "2026-11-29"
+    "return": "2027-07-25",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "Marseille",
+    "country": "France",
+    "code": "MRS",
+    "price": 1135.0,
+    "outbound": "2027-07-03",
+    "return": "2027-07-11",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "Krak\u00f3w",
+    "country": "Poland",
+    "code": "KRK",
+    "price": 1185.0,
+    "outbound": "2027-07-05",
+    "return": "2027-07-14",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "Samana",
+    "country": "Dominican Republic",
+    "code": "AZS",
+    "price": 1405.0,
+    "outbound": "2027-07-04",
+    "return": "2027-07-11",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "Hyderabad",
+    "country": "India",
+    "code": "HYD",
+    "price": 1631.0,
+    "outbound": "2027-07-15",
+    "return": "2027-07-21",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "Entebbe",
+    "country": "Uganda",
+    "code": "EBB",
+    "price": 1675.0,
+    "outbound": "2027-07-10",
+    "return": "2027-07-19",
+    "date": "2026-12-02"
+  },
+  {
+    "city": "Medell\u00edn",
+    "country": "Colombia",
+    "code": "MDE",
+    "price": 594.0,
+    "outbound": "2027-07-09",
+    "return": "2027-07-15",
+    "date": "2026-12-02"
   }
 ]
