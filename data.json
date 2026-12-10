@@ -1588,5 +1588,45 @@
     "city": "St. John's",
     "price": 703.0,
     "date": "2026-12-08"
+  },
+  {
+    "city": "Barcelona",
+    "price": 1187.0,
+    "date": "2026-12-10"
+  },
+  {
+    "city": "Paris (CDG)",
+    "price": 1090.0,
+    "date": "2026-12-10"
+  },
+  {
+    "city": "Edinburgh",
+    "price": 1295.0,
+    "date": "2026-12-10"
+  },
+  {
+    "city": "Rome",
+    "price": 1058.0,
+    "date": "2026-12-10"
+  },
+  {
+    "city": "Ponta Delgada (Azores)",
+    "price": 1098.0,
+    "date": "2026-12-10"
+  },
+  {
+    "city": "San Jos\u00e9",
+    "price": 903.0,
+    "date": "2026-12-10"
+  },
+  {
+    "city": "Panama City",
+    "price": 928.0,
+    "date": "2026-12-10"
+  },
+  {
+    "city": "St. John's",
+    "price": 703.0,
+    "date": "2026-12-10"
   }
 ]
