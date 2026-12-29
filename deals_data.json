@@ -1,48 +1,12 @@
 [
   {
-    "city": "Samana",
-    "country": "Dominican Republic",
-    "code": "AZS",
-    "price": 762.0,
-    "outbound": "2027-07-04",
-    "return": "2027-07-11",
-    "date": "2026-12-27"
-  },
-  {
     "city": "Montego Bay",
     "country": "Jamaica",
     "code": "MBJ",
     "price": 401.0,
     "outbound": "2027-07-24",
     "return": "2027-07-31",
-    "date": "2026-12-27"
-  },
-  {
-    "city": "Denpasar",
-    "country": "Indonesia",
-    "code": "DPS",
-    "price": 1349.0,
-    "outbound": "2027-07-09",
-    "return": "2027-07-16",
-    "date": "2026-12-27"
-  },
-  {
-    "city": "San Juan",
-    "country": "Puerto Rico",
-    "code": "SJU",
-    "price": 464.0,
-    "outbound": "2027-07-02",
-    "return": "2027-07-08",
-    "date": "2026-12-27"
-  },
-  {
-    "city": "Kailua-Kona",
-    "country": "United States",
-    "code": "KOA",
-    "price": 724.0,
-    "outbound": "2027-07-16",
-    "return": "2027-07-22",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
     "city": "Punta Cana",
@@ -51,7 +15,7 @@
     "price": 416.0,
     "outbound": "2027-07-03",
     "return": "2027-07-10",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
     "city": "Guadalajara",
@@ -60,16 +24,7 @@
     "price": 444.0,
     "outbound": "2027-07-04",
     "return": "2027-07-11",
-    "date": "2026-12-27"
-  },
-  {
-    "city": "Saint Vincent",
-    "country": "St. Vincent & Grenadines",
-    "code": "SVD",
-    "price": 724.0,
-    "outbound": "2027-07-15",
-    "return": "2027-07-22",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
     "city": "Faro",
@@ -78,16 +33,25 @@
     "price": 761.0,
     "outbound": "2027-07-04",
     "return": "2027-07-12",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
     "city": "Tokyo",
     "country": "Japan",
     "code": "NRT",
-    "price": 1234.0,
-    "outbound": "2027-07-26",
-    "return": "2027-08-03",
-    "date": "2026-12-27"
+    "price": 1247.0,
+    "outbound": "2027-07-12",
+    "return": "2027-07-20",
+    "date": "2026-12-29"
+  },
+  {
+    "city": "Saint Vincent",
+    "country": "St. Vincent & Grenadines",
+    "code": "SVD",
+    "price": 772.0,
+    "outbound": "2027-07-15",
+    "return": "2027-07-22",
+    "date": "2026-12-29"
   },
   {
     "city": "Manzanillo",
@@ -96,7 +60,7 @@
     "price": 809.0,
     "outbound": "2027-07-17",
     "return": "2027-07-24",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
     "city": "Recife",
@@ -105,7 +69,7 @@
     "price": 1142.0,
     "outbound": "2027-07-09",
     "return": "2027-07-15",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
     "city": "Canc\u00fan",
@@ -114,34 +78,61 @@
     "price": 367.0,
     "outbound": "2027-07-24",
     "return": "2027-07-31",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
     "city": "Douala",
     "country": "Cameroon",
     "code": "DLA",
-    "price": 1587.0,
+    "price": 1588.0,
     "outbound": "2027-07-04",
     "return": "2027-07-11",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
     "city": "Bogot\u00e1",
     "country": "Colombia",
     "code": "BOG",
-    "price": 604.0,
+    "price": 605.0,
     "outbound": "2027-07-19",
     "return": "2027-07-27",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
+  },
+  {
+    "city": "Entebbe",
+    "country": "Uganda",
+    "code": "EBB",
+    "price": 1500.0,
+    "outbound": "2027-07-04",
+    "return": "2027-07-13",
+    "date": "2026-12-29"
+  },
+  {
+    "city": "San Juan",
+    "country": "Puerto Rico",
+    "code": "SJU",
+    "price": 548.0,
+    "outbound": "2027-07-02",
+    "return": "2027-07-08",
+    "date": "2026-12-29"
+  },
+  {
+    "city": "Kailua-Kona",
+    "country": "United States",
+    "code": "KOA",
+    "price": 832.0,
+    "outbound": "2027-07-16",
+    "return": "2027-07-25",
+    "date": "2026-12-29"
   },
   {
     "city": "Minneapolis",
     "country": "United States",
     "code": "MSP",
-    "price": 489.0,
+    "price": 491.0,
     "outbound": "2027-07-18",
     "return": "2027-07-25",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
     "city": "Kauai",
@@ -150,7 +141,7 @@
     "price": 946.0,
     "outbound": "2027-07-08",
     "return": "2027-07-14",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
     "city": "Santa Mar\u00eda Huatulco",
@@ -159,25 +150,7 @@
     "price": 997.0,
     "outbound": "2027-07-15",
     "return": "2027-07-21",
-    "date": "2026-12-27"
-  },
-  {
-    "city": "Marseille",
-    "country": "France",
-    "code": "MRS",
-    "price": 1058.0,
-    "outbound": "2027-07-11",
-    "return": "2027-07-20",
-    "date": "2026-12-27"
-  },
-  {
-    "city": "Tampa",
-    "country": "United States",
-    "code": "TPA",
-    "price": 300.0,
-    "outbound": "2027-07-05",
-    "return": "2027-07-11",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
     "city": "Saskatoon",
@@ -186,16 +159,7 @@
     "price": 294.0,
     "outbound": "2027-07-15",
     "return": "2027-07-22",
-    "date": "2026-12-27"
-  },
-  {
-    "city": "Guatemala City",
-    "country": "Guatemala",
-    "code": "GUA",
-    "price": 564.0,
-    "outbound": "2027-07-01",
-    "return": "2027-07-08",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
     "city": "Brisbane",
@@ -204,34 +168,16 @@
     "price": 2003.0,
     "outbound": "2027-07-31",
     "return": "2027-08-09",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
-    "city": "Vijayawada",
-    "country": "India",
-    "code": "VGA",
-    "price": 2190.0,
-    "outbound": "2027-07-12",
-    "return": "2027-07-20",
-    "date": "2026-12-27"
-  },
-  {
-    "city": "Timmins",
-    "country": "Canada",
-    "code": "YTS",
-    "price": 374.0,
-    "outbound": "2027-07-08",
-    "return": "2027-07-16",
-    "date": "2026-12-27"
-  },
-  {
-    "city": "Cura\u00e7ao",
-    "country": "Cura\u00e7ao",
-    "code": "CUR",
-    "price": 572.0,
-    "outbound": "2027-07-01",
-    "return": "2027-07-07",
-    "date": "2026-12-27"
+    "city": "Florian\u00f3polis",
+    "country": "Brazil",
+    "code": "FLN",
+    "price": 1044.0,
+    "outbound": "2027-07-19",
+    "return": "2027-07-25",
+    "date": "2026-12-29"
   },
   {
     "city": "Bucharest",
@@ -240,33 +186,87 @@
     "price": 1082.0,
     "outbound": "2027-07-10",
     "return": "2027-07-16",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
-    "city": "Entebbe",
-    "country": "Uganda",
-    "code": "EBB",
-    "price": 1626.0,
-    "outbound": "2027-07-01",
-    "return": "2027-07-07",
-    "date": "2026-12-27"
+    "city": "Marseille",
+    "country": "France",
+    "code": "MRS",
+    "price": 1100.0,
+    "outbound": "2027-07-11",
+    "return": "2027-07-20",
+    "date": "2026-12-29"
   },
   {
     "city": "Dar es Salaam",
     "country": "Tanzania",
     "code": "DAR",
-    "price": 1709.0,
+    "price": 1708.0,
     "outbound": "2027-07-03",
     "return": "2027-07-12",
-    "date": "2026-12-27"
+    "date": "2026-12-29"
   },
   {
-    "city": "Melbourne",
-    "country": "Australia",
-    "code": "MEL",
-    "price": 1934.0,
-    "outbound": "2027-07-26",
-    "return": "2027-08-04",
-    "date": "2026-12-27"
+    "city": "Frankfurt am Main",
+    "country": "Germany",
+    "code": "FRA",
+    "price": 917.0,
+    "outbound": "2027-07-19",
+    "return": "2027-07-27",
+    "date": "2026-12-29"
+  },
+  {
+    "city": "Dakar",
+    "country": "Senegal",
+    "code": "DSS",
+    "price": 1604.0,
+    "outbound": "2027-07-02",
+    "return": "2027-07-08",
+    "date": "2026-12-29"
+  },
+  {
+    "city": "Kingston",
+    "country": "Jamaica",
+    "code": "KIN",
+    "price": 527.0,
+    "outbound": "2027-07-12",
+    "return": "2027-07-19",
+    "date": "2026-12-29"
+  },
+  {
+    "city": "Heraklion",
+    "country": "Greece",
+    "code": "HER",
+    "price": 1085.0,
+    "outbound": "2027-07-10",
+    "return": "2027-07-18",
+    "date": "2026-12-29"
+  },
+  {
+    "city": "Lagos",
+    "country": "Nigeria",
+    "code": "LOS",
+    "price": 1495.0,
+    "outbound": "2027-07-04",
+    "return": "2027-07-10",
+    "date": "2026-12-29"
+  },
+  {
+    "city": "Accra",
+    "country": "Ghana",
+    "code": "ACC",
+    "price": 1600.0,
+    "outbound": "2027-07-04",
+    "return": "2027-07-10",
+    "date": "2026-12-29"
+  },
+  {
+    "city": "Guatemala City",
+    "country": "Guatemala",
+    "code": "GUA",
+    "price": 600.0,
+    "outbound": "2027-07-01",
+    "return": "2027-07-08",
+    "date": "2026-12-29"
   }
 ]
